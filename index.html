@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maison Intérieur — Luxury Interior Design Studio</title>
+  <meta name="description" content="Award-winning luxury interior design studio crafting timeless, bespoke living spaces. Explore our portfolio of residential and commercial projects.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Swiper CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Preloader -->
+  <div id="preloader">
+    <span class="loader-text">MAISON</span>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <a href="#" class="nav-logo">Maison</a>
+    <div class="nav-links">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#process">Process</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#contact" class="nav-cta">Get in Touch</a>
+    </div>
+    <div class="hamburger" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#process">Process</a>
+    <a href="#testimonials">Reviews</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-tag">Award-Winning Design Studio</p>
+      <h1 class="hero-title">Crafting Spaces<br>That Inspire</h1>
+      <p class="hero-sub">We create timeless interiors that blend elegance with comfort — spaces where every detail tells a story.</p>
+      <a href="#portfolio" class="hero-btn">View Our Work</a>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      Scroll
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="about-img">
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=960&q=80" alt="Elegant living room interior" loading="lazy">
+    </div>
+    <div class="about-text">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">Where Vision<br>Meets Craft</h2>
+      <p class="section-desc">Founded in 2012, Maison Intérieur is a boutique design studio specializing in luxury residential and commercial interiors. We believe that great design is invisible — it simply feels right. Our team of architects and designers work closely with each client to create bespoke environments that reflect their unique personality and lifestyle.</p>
+      <p class="section-desc">Every project begins with listening. We understand that your space is an extension of who you are, and we honor that by crafting interiors that are as functional as they are beautiful.</p>
+      <div class="about-stat-row">
+        <div class="about-stat">
+          <h3><span class="counter" data-target="250" data-suffix="+">0</span></h3>
+          <p>Projects Completed</p>
+        </div>
+        <div class="about-stat">
+          <h3><span class="counter" data-target="12" data-suffix="">0</span></h3>
+          <p>Years of Experience</p>
+        </div>
+        <div class="about-stat">
+          <h3><span class="counter" data-target="35" data-suffix="">0</span></h3>
+          <p>Design Awards</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="section services" id="services">
+    <p class="section-tag">What We Do</p>
+    <h2 class="section-title">Our Services</h2>
+    <p class="section-desc" style="margin:0 auto">Tailored design solutions for every space, guided by precision and a passion for beauty.</p>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Living Room</h3>
+        <p>Sophisticated living spaces designed for comfort, conversation, and effortless elegance.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3>Kitchen</h3>
+        <p>Modern kitchens that balance culinary functionality with refined aesthetic sensibility.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M2 4v16"/><path d="M2 8h18a2 2 0 0 1 2 2v10"/><path d="M2 17h20"/><path d="M6 8v9"/></svg>
+        </div>
+        <h3>Bedroom</h3>
+        <p>Serene retreats crafted for rest and rejuvenation with luxurious textures and tones.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3>Office</h3>
+        <p>Productive workspaces that foster creativity and reflect professional excellence.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 22c-4.97 0-9-2.69-9-6v-4c0-3.31 4.03-6 9-6s9 2.69 9 6v4c0 3.31-4.03 6-9 6z"/><path d="M12 6V2"/><path d="M8 4l4 2 4-2"/></svg>
+        </div>
+        <h3>Outdoor</h3>
+        <p>Seamless indoor-outdoor living areas that bring nature into your daily experience.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><rect x="1" y="3" width="22" height="18" rx="2"/><line x1="1" y1="9" x2="23" y2="9"/><line x1="1" y1="15" x2="23" y2="15"/><line x1="8" y1="3" x2="8" y2="21"/><line x1="16" y1="3" x2="16" y2="21"/></svg>
+        </div>
+        <h3>Commercial</h3>
+        <p>Branded environments for hospitality, retail, and corporate spaces that leave lasting impressions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="section portfolio" id="portfolio">
+    <div class="portfolio-header">
+      <div>
+        <p class="section-tag">Selected Work</p>
+        <h2 class="section-title">Our Portfolio</h2>
+      </div>
+    </div>
+    <div class="portfolio-grid">
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=640&q=80" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=32&q=10" alt="Modern living room">
+        <div class="portfolio-overlay"><h4>The Serene Suite</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=640&q=80" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=32&q=10" alt="Luxury home exterior">
+        <div class="portfolio-overlay"><h4>Villa Cascadia</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?w=640&q=80" src="https://images.unsplash.com/photo-1618219908412-a29a1bb7b86e?w=32&q=10" alt="Minimalist kitchen">
+        <div class="portfolio-overlay"><h4>Culinary Atelier</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=640&q=80" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?w=32&q=10" alt="Bedroom interior">
+        <div class="portfolio-overlay"><h4>Ivory Chambers</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=640&q=80" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=32&q=10" alt="Modern sofa">
+        <div class="portfolio-overlay"><h4>Monochrome Lounge</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=640&q=80" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=32&q=10" alt="Luxury bathroom">
+        <div class="portfolio-overlay"><h4>Spa Noir</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=640&q=80" src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=32&q=10" alt="Office space">
+        <div class="portfolio-overlay"><h4>The Attic Studio</h4></div>
+      </div>
+      <div class="portfolio-item">
+        <img data-src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=640&q=80" src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=32&q=10" alt="Modern interior">
+        <div class="portfolio-overlay"><h4>Nordic Retreat</h4></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div class="lightbox" id="lightbox">
+    <div class="lightbox-close">&times;</div>
+    <img src="" alt="Portfolio image">
+    <div class="lightbox-caption"></div>
+  </div>
+
+  <!-- Process Section -->
+  <section class="section process" id="process">
+    <p class="section-tag">How We Work</p>
+    <h2 class="section-title">Our Design Process</h2>
+    <p class="section-desc">A refined four-step journey from concept to completion, ensuring every detail exceeds expectations.</p>
+    <div class="process-steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <h3>Discovery</h3>
+        <p>We begin with an in-depth consultation to understand your vision, lifestyle, and aesthetic preferences.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <h3>Concept</h3>
+        <p>Our team develops mood boards, material palettes, and spatial plans that bring your vision to life.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <h3>Design</h3>
+        <p>Detailed 3D renderings and technical drawings are created for full visualization before any construction begins.</p>
+        <div class="step-line"></div>
+      </div>
+      <div class="step">
+        <div class="step-num">04</div>
+        <h3>Delivery</h3>
+        <p>We manage every aspect of execution — from procurement to installation — ensuring a flawless result.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="section testimonials" id="testimonials">
+    <p class="section-tag">Client Stories</p>
+    <h2 class="section-title">What Our Clients Say</h2>
+    <div class="swiper">
+      <div class="swiper-wrapper">
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote>"Maison transformed our home into a sanctuary. Every room feels like a curated experience — the attention to detail is simply unmatched."</blockquote>
+            <p class="client-name">Alexandra Whitfield</p>
+            <p class="client-role">Homeowner, London</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote>"Working with Maison was an absolute pleasure. They understood our brand instantly and delivered a hotel lobby that leaves every guest speechless."</blockquote>
+            <p class="client-name">Marcus Chen</p>
+            <p class="client-role">Hotel Director, Singapore</p>
+          </div>
+        </div>
+        <div class="swiper-slide">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <blockquote>"From the first sketch to the final reveal, the process was seamless. Our penthouse feels like a work of art we get to live in every day."</blockquote>
+            <p class="client-name">Elena Rossi</p>
+            <p class="client-role">Architect, Milan</p>
+          </div>
+        </div>
+      </div>
+      <div class="swiper-pagination"></div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="contact-bg"></div>
+    <div class="contact-inner">
+      <p class="section-tag">Start Your Project</p>
+      <h2 class="section-title">Get in Touch</h2>
+      <p class="section-desc">Tell us about your vision and let's create something extraordinary together.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-group">
+          <input type="text" placeholder="Your Name" required id="formName">
+        </div>
+        <div class="form-group">
+          <input type="email" placeholder="Email Address" required id="formEmail">
+        </div>
+        <div class="form-group">
+          <textarea placeholder="Tell us about your project..." required id="formMessage"></textarea>
+        </div>
+        <button type="submit" class="submit-btn">Send Message</button>
+        <div class="success-msg">
+          <svg viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          <p>Message Sent Successfully</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer" id="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav-logo">Maison</a>
+        <p>Creating timeless interiors that blend luxury with livability since 2012.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+          <a href="#" aria-label="Pinterest"><svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12c0 4.24 2.65 7.86 6.39 9.29-.09-.78-.17-1.98.04-2.83.19-.78 1.22-5.17 1.22-5.17s-.31-.62-.31-1.54c0-1.45.84-2.53 1.88-2.53.89 0 1.32.67 1.32 1.47 0 .89-.57 2.23-.86 3.47-.25 1.04.52 1.88 1.54 1.88 1.85 0 3.27-1.95 3.27-4.77 0-2.49-1.79-4.23-4.35-4.23-2.96 0-4.7 2.22-4.7 4.52 0 .89.35 1.85.78 2.37.09.1.1.19.07.3-.08.33-.25 1.04-.29 1.18-.05.19-.15.23-.35.14-1.31-.61-2.13-2.53-2.13-4.07 0-3.31 2.41-6.36 6.94-6.36 3.65 0 6.48 2.6 6.48 6.07 0 3.62-2.28 6.54-5.45 6.54-1.06 0-2.07-.55-2.41-1.21l-.66 2.5c-.24.91-.88 2.05-1.31 2.75A10 10 0 0 0 22 12c0-5.52-4.48-10-10-10z"/></svg></a>
+          <a href="#" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+        </div>
+      </div>
+      <div>
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#process">Process</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#">Residential</a></li>
+          <li><a href="#">Commercial</a></li>
+          <li><a href="#">Renovation</a></li>
+          <li><a href="#">Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="mailto:hello@maison.com">hello@maison.com</a></li>
+          <li><a href="tel:+442012345678">+44 20 1234 5678</a></li>
+          <li><a href="#">12 Kensington Lane</a></li>
+          <li><a href="#">London, W8 5NP</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Maison Intérieur. All rights reserved.</p>
+      <p>Designed with intention.</p>
+    </div>
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Main Script -->
+  <script src="script.js"></script>
+</body>
+</html>
